@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-26T08:34:11 IST" name="Suite" finished-at="2025-11-26T08:34:23 IST" duration-ms="11720">
+    <groups>
+    </groups>
+    <test started-at="2025-11-26T08:34:11 IST" name="Test" finished-at="2025-11-26T08:34:23 IST" duration-ms="11720">
+      <class name="testng.test.Login">
+        <test-method is-config="true" signature="dosetup()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:09 IST" name="dosetup" finished-at="2025-11-26T08:34:11 IST" duration-ms="2014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dosetup -->
+        <test-method is-config="true" signature="locator()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:12 IST" name="locator" finished-at="2025-11-26T08:34:13 IST" duration-ms="275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locator -->
+        <test-method signature="doLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:13 IST" name="doLogin" data-provider="loginData" finished-at="2025-11-26T08:34:13 IST" duration-ms="432" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Both are empty]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doLogin -->
+        <test-method is-config="true" signature="DoAssert()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:13 IST" name="DoAssert" finished-at="2025-11-26T08:34:14 IST" duration-ms="1045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DoAssert -->
+        <test-method is-config="true" signature="locator()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:14 IST" name="locator" finished-at="2025-11-26T08:34:14 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locator -->
+        <test-method signature="doLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:14 IST" name="doLogin" data-provider="loginData" finished-at="2025-11-26T08:34:14 IST" duration-ms="225" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Email is empty]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doLogin -->
+        <test-method is-config="true" signature="DoAssert()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:14 IST" name="DoAssert" finished-at="2025-11-26T08:34:15 IST" duration-ms="1025" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DoAssert -->
+        <test-method is-config="true" signature="locator()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:15 IST" name="locator" finished-at="2025-11-26T08:34:16 IST" duration-ms="149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locator -->
+        <test-method signature="doLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:16 IST" name="doLogin" data-provider="loginData" finished-at="2025-11-26T08:34:16 IST" duration-ms="230" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Password is empty]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doLogin -->
+        <test-method is-config="true" signature="DoAssert()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:16 IST" name="DoAssert" finished-at="2025-11-26T08:34:17 IST" duration-ms="1022" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DoAssert -->
+        <test-method is-config="true" signature="locator()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:17 IST" name="locator" finished-at="2025-11-26T08:34:17 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locator -->
+        <test-method signature="doLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:17 IST" name="doLogin" data-provider="loginData" finished-at="2025-11-26T08:34:17 IST" duration-ms="198" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Both are invalid]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doLogin -->
+        <test-method is-config="true" signature="DoAssert()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:17 IST" name="DoAssert" finished-at="2025-11-26T08:34:18 IST" duration-ms="1013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DoAssert -->
+        <test-method is-config="true" signature="locator()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:18 IST" name="locator" finished-at="2025-11-26T08:34:18 IST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locator -->
+        <test-method signature="doLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:18 IST" name="doLogin" data-provider="loginData" finished-at="2025-11-26T08:34:19 IST" duration-ms="210" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Password is invalid]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doLogin -->
+        <test-method is-config="true" signature="DoAssert()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:19 IST" name="DoAssert" finished-at="2025-11-26T08:34:20 IST" duration-ms="1016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DoAssert -->
+        <test-method is-config="true" signature="locator()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:20 IST" name="locator" finished-at="2025-11-26T08:34:20 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locator -->
+        <test-method signature="doLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:20 IST" name="doLogin" data-provider="loginData" finished-at="2025-11-26T08:34:20 IST" duration-ms="236" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Email is invalid]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes@gmail]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doLogin -->
+        <test-method is-config="true" signature="DoAssert()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:20 IST" name="DoAssert" finished-at="2025-11-26T08:34:21 IST" duration-ms="1027" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DoAssert -->
+        <test-method is-config="true" signature="locator()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:21 IST" name="locator" finished-at="2025-11-26T08:34:21 IST" duration-ms="159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locator -->
+        <test-method signature="doLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:21 IST" name="doLogin" data-provider="loginData" finished-at="2025-11-26T08:34:21 IST" duration-ms="294" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Both are valid]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doLogin -->
+        <test-method is-config="true" signature="DoAssert()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:21 IST" name="DoAssert" finished-at="2025-11-26T08:34:23 IST" duration-ms="1614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DoAssert -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testng.test.Login@273e7444]" started-at="2025-11-26T08:34:24 IST" name="teardown" finished-at="2025-11-26T08:34:24 IST" duration-ms="191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testng.test.Login -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
