@@ -4,6 +4,7 @@
   <test thread-count="5" name="Test">
     <classes>
       <class name="testng.test.Login"/>
+      <class name="testng.test.Regestration"/>
     </classes>
   </test> <!-- Test -->
   <listeners>

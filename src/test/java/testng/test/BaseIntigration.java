@@ -19,6 +19,7 @@ public class BaseIntigration {
 
 	WebDriver driver;
 	WebElement email,pass,signin,logout;
+	WebElement rname, rmobile, remail, rpass,rlink,rsubmit;
 	Properties prop;
 	TestUtil test=new TestUtil();
 	String tName;
@@ -48,10 +49,12 @@ public class BaseIntigration {
 		return test.readExcelData("Sheet1");
 	}
 	
-	
-	@AfterSuite
-	public void teardown()
-	{
-		driver.quit();
+	@DataProvider
+	public Object[][] registerData() throws IOException{
+		return test.readExcelData("Sheet2");
 	}
+	
+	
+	
+	
 }
